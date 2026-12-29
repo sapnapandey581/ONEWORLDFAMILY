@@ -34,8 +34,8 @@ window.OWF_CONTENT = {
   },
   "products": [
     {
-      "id": "starter-kit",
       "title": "Yoga Essentials Kit",
+      "id": "starter-kit",
       "category": "Yoga",
       "kind": "Physical product",
       "price": "49",
@@ -49,8 +49,8 @@ window.OWF_CONTENT = {
       "fulfillment": "Delivery or access details will be confirmed before launch."
     },
     {
-      "id": "dumbbells",
       "title": "Home Strength Kit",
+      "id": "dumbbells",
       "category": "Gym",
       "kind": "Physical product",
       "price": "69",
@@ -64,8 +64,8 @@ window.OWF_CONTENT = {
       "fulfillment": "Delivery or access details will be confirmed before launch."
     },
     {
-      "id": "meal-guide",
       "title": "Plant-Forward Meal Guide",
+      "id": "meal-guide",
       "category": "Nutrition",
       "kind": "Digital guide",
       "price": "12",
@@ -79,8 +79,8 @@ window.OWF_CONTENT = {
       "fulfillment": "Delivery or access details will be confirmed before launch."
     },
     {
-      "id": "yoga-foundations",
       "title": "Yoga Foundations",
+      "id": "yoga-foundations",
       "category": "Yoga",
       "kind": "Online program",
       "price": "35",
@@ -94,8 +94,8 @@ window.OWF_CONTENT = {
       "fulfillment": "Delivery or access details will be confirmed before launch."
     },
     {
-      "id": "strength-foundations",
       "title": "Strength Foundations",
+      "id": "strength-foundations",
       "category": "Gym",
       "kind": "Online program",
       "price": "39",
@@ -109,8 +109,8 @@ window.OWF_CONTENT = {
       "fulfillment": "Delivery or access details will be confirmed before launch."
     },
     {
-      "id": "wellness-journal",
       "title": "Mindful Living Journal",
+      "id": "wellness-journal",
       "category": "Lifestyle",
       "kind": "Physical product",
       "price": "19",
@@ -166,26 +166,6 @@ window.OWF_CONTENT = {
       "image": "Journal"
     }
   ],
-  "policies": {
-    "shipping": "Shipping destinations, delivery charges and timing will be published before the shop accepts orders.",
-    "returns": "Return, cancellation and refund terms will be published before the shop accepts orders.",
-    "privacy": "The storefront does not collect card details. If checkout is enabled, the chosen payment provider processes payment and collects information necessary for the order.",
-    "wellbeing": "Yoga, strength and nutrition material is general education, not a substitute for medical advice or personalized treatment. Consider your individual health, mobility and dietary needs."
-  },
-  "faqs": [
-    {
-      "question": "Can I order products now?",
-      "answer": "Not yet. This is a preview catalogue. Ordering will open after merchant, product and fulfillment details are configured."
-    },
-    {
-      "question": "How will payment work?",
-      "answer": "You will review the order and continue to a secure hosted payment page. The storefront does not request or store payment card information."
-    },
-    {
-      "question": "Can I view yoga learning resources?",
-      "answer": "Yes. The Yoga page includes general educational guidance and an existing Udemy course."
-    }
-  ],
   "gallery": [
     {
       "title": "Mayurasana",
@@ -223,6 +203,26 @@ window.OWF_CONTENT = {
       "image": "images/prasarita-padottanasana.webp"
     }
   ],
+  "policies": {
+    "shipping": "Shipping destinations, delivery charges and timing will be published before the shop accepts orders.",
+    "returns": "Return, cancellation and refund terms will be published before the shop accepts orders.",
+    "privacy": "The storefront does not collect card details. If checkout is enabled, the chosen payment provider processes payment and collects information necessary for the order.",
+    "wellbeing": "Yoga, strength and nutrition material is general education, not a substitute for medical advice or personalized treatment. Consider your individual health, mobility and dietary needs."
+  },
+  "faqs": [
+    {
+      "question": "Can I order products now?",
+      "answer": "Not yet. This is a preview catalogue. Ordering will open after merchant, product and fulfillment details are configured."
+    },
+    {
+      "question": "How will payment work?",
+      "answer": "You will review the order and continue to a secure hosted payment page. The storefront does not request or store payment card information."
+    },
+    {
+      "question": "Can I view yoga learning resources?",
+      "answer": "Yes. The Yoga page includes general educational guidance and an existing Udemy course."
+    }
+  ],
   "classMaterials": [
     {
       "title": "Day 1: Surya Namaskar",
@@ -230,8 +230,8 @@ window.OWF_CONTENT = {
       "description": "Learn the twelve steps of Surya Namaskar with illustrated pose references, then connect breath and movement at a comfortable pace.",
       "sequence": "4 min | Chanting and opening breath | 2 min: Guru and Patanjali invocations. 2 min: comfortable Full Yogic Breath; no forced breathing.\n10 min | Sukshma Vyayama | 5 min upper body: shoulder, wrist, neck mobility and side sways. 5 min lower body: gentle punches, hip, knee and ankle mobility; step in place rather than jump if preferred.\n10 min | Surya Namaskar - preparation | Introduce the sequence, comfortable range, supported lunge, wall or chair alternatives and gentle transitions.\n18 min | Surya Namaskar - guided rounds | Practise slowly: prayer, raised arms, forward fold, lunge, plank or tabletop, knees-down lowering, low Cobra, downward dog or tabletop, lunge, fold, raised arms and prayer. Alternate leading legs; pause as needed.\n7 min | Cooling breath and Yoga Nidra | 2 min: gentle Nadi Shodhana or Bhramari. 5 min: short guided Yoga Nidra.\n11 min | Meditation and knowledge | 10 min: guided Panch Kosha meditation or quiet meditation. 1 min: closing knowledge point.",
       "teacherNote": "Suggested 60-minute class. Alternate the leading leg for the next round; use a comfortable range, gentle variations and rest. Photos show one demonstrated variation; do not force the backbend.",
-      "pdfLink": "class-materials/day-1.pdf",
-      "photos": "Steps 1-6 | 1. Pranamasana (Prayer Pose) | images/surya-namaskar/01-pranamasana.webp\nSteps 1-6 | 2. Hasta Uttanasana (Raised Arms) | images/surya-namaskar/02-hasta-uttanasana.webp\nSteps 1-6 | 3. Hastapadasana (Forward Bend) | images/surya-namaskar/03-hastapadasana.webp\nSteps 1-6 | 4. Ashwa Sanchalanasana (Low Lunge) | images/surya-namaskar/04-ashwa-sanchalanasana.webp\nSteps 1-6 | 5. Dandasana / Phalakasana (Plank) | images/surya-namaskar/05-plank.webp\nSteps 1-6 | 6. Ashtanga Namaskara (Knees-down lowering variation) | images/surya-namaskar/06-knees-down-lowering.webp\nSteps 7-12 | 7. Bhujangasana (Cobra Pose) | images/surya-namaskar/07-bhujangasana.webp\nSteps 7-12 | 8. Parvatasana (Downward-Facing Dog) | images/surya-namaskar/08-parvatasana.webp\nSteps 7-12 | 9. Ashwa Sanchalanasana (Returning Low Lunge) | images/surya-namaskar/09-ashwa-sanchalanasana.webp\nSteps 7-12 | 10. Hastapadasana (Returning Forward Bend) | images/surya-namaskar/10-hastapadasana.webp\nSteps 7-12 | 11. Hasta Uttanasana (Raised Arms) | images/surya-namaskar/11-hasta-uttanasana.webp\nSteps 7-12 | 12. Pranamasana (Prayer Pose) | images/surya-namaskar/12-pranamasana.webp"
+      "photos": "Steps 1-6 | 1. Pranamasana (Prayer Pose) | images/surya-namaskar/01-pranamasana.webp\nSteps 1-6 | 2. Hasta Uttanasana (Raised Arms) | images/surya-namaskar/02-hasta-uttanasana.webp\nSteps 1-6 | 3. Hastapadasana (Forward Bend) | images/surya-namaskar/03-hastapadasana.webp\nSteps 1-6 | 4. Ashwa Sanchalanasana (Low Lunge) | images/surya-namaskar/04-ashwa-sanchalanasana.webp\nSteps 1-6 | 5. Dandasana / Phalakasana (Plank) | images/surya-namaskar/05-plank.webp\nSteps 1-6 | 6. Ashtanga Namaskara (Knees-down lowering variation) | images/surya-namaskar/06-knees-down-lowering.webp\nSteps 7-12 | 7. Bhujangasana (Cobra Pose) | images/surya-namaskar/07-bhujangasana.webp\nSteps 7-12 | 8. Parvatasana (Downward-Facing Dog) | images/surya-namaskar/08-parvatasana.webp\nSteps 7-12 | 9. Ashwa Sanchalanasana (Returning Low Lunge) | images/surya-namaskar/09-ashwa-sanchalanasana.webp\nSteps 7-12 | 10. Hastapadasana (Returning Forward Bend) | images/surya-namaskar/10-hastapadasana.webp\nSteps 7-12 | 11. Hasta Uttanasana (Raised Arms) | images/surya-namaskar/11-hasta-uttanasana.webp\nSteps 7-12 | 12. Pranamasana (Prayer Pose) | images/surya-namaskar/12-pranamasana.webp",
+      "pdfLink": "class-materials/day-1.pdf"
     },
     {
       "title": "Day 2: Standing Asanas",
@@ -239,8 +239,8 @@ window.OWF_CONTENT = {
       "description": "Prepare the body for five main standing asanas, using the supplied founder practice photographs as visual references.",
       "sequence": "4 min | Chanting and opening breath | 2 min: Guru and Patanjali invocations. 2 min: comfortable Full Yogic Breath; no forced breathing.\n10 min | Sukshma Vyayama | 5 min upper body: shoulder, wrist, neck mobility and side sways. 5 min lower body: gentle punches, hip, knee and ankle mobility; step in place rather than jump if preferred.\n21 min | Preparatory poses | Wall-supported and hands-on-legs half forward bends; single-arm and overhead side bends; Virabhadrasana II; gentle block-assisted backbend. Include both sides, demonstrations and rest.\n1 min | Hastapadasana (Forward Bend) | Bent knees or hand support as needed.\n1 min | Ardhachakrasana (Backward Bend into Half Wheel) | Choose a gentle comfortable extension.\n1.5 min | Trikonasana (Triangle Pose) | Both sides; use a block or chair.\n1.5 min | Katichakrasana (Spinal Twist) | Both sides; turn gently.\n2 min | Vrikshasana (Tree Pose) | Both sides; wall support or toes on floor.\n7 min | Cooling breath and Yoga Nidra | 2 min: gentle Nadi Shodhana or Bhramari. 5 min: short guided Yoga Nidra.\n11 min | Meditation and knowledge | 10 min: guided Panch Kosha meditation or quiet meditation. 1 min: closing knowledge point.",
       "teacherNote": "Main standing asanas total 7 minutes, as supplied. Timings are class allocations, not mandatory continuous holds. Remaining time is a suggested adaptation.",
-      "pdfLink": "class-materials/day-2.pdf",
-      "photos": "Main | Hastapadasana (Forward Bend) - 1 min | images/standing/hastapadasana.webp\nMain | Ardhachakrasana (Backward Bend into Half Wheel) - 1 min | images/standing/ardhachakrasana.webp\nMain | Trikonasana (Triangle Pose) - 1.5 min | images/standing/trikonasana-a.webp, images/standing/trikonasana-b.webp\nMain | Katichakrasana (Spinal Twist) - 1.5 min | images/standing/katichakrasana-a.webp, images/standing/katichakrasana-b.webp\nMain | Vrikshasana (Tree Pose) - 2 min | images/standing/vrikshasana-a.webp, images/standing/vrikshasana-b.webp\nPreparatory | Wall-supported half forward bend | images/standing/wall-half-bend.webp\nPreparatory | Half forward bend, hands on legs | images/standing/half-forward-bend.webp\nPreparatory | Single-arm standing side bend | images/standing/single-arm-side-bend-a.webp, images/standing/single-arm-side-bend-b.webp\nPreparatory | Overhead standing side bend | images/standing/overhead-side-bend-a.webp, images/standing/overhead-side-bend-b.webp\nPreparatory | Virabhadrasana II (Warrior II) | images/standing/warrior-ii-a.webp, images/standing/warrior-ii-b.webp\nPreparatory | Block-assisted standing backward bend | images/standing/block-backbend.webp"
+      "photos": "Main | Hastapadasana (Forward Bend) - 1 min | images/standing/hastapadasana.webp\nMain | Ardhachakrasana (Backward Bend into Half Wheel) - 1 min | images/standing/ardhachakrasana.webp\nMain | Trikonasana (Triangle Pose) - 1.5 min | images/standing/trikonasana-a.webp, images/standing/trikonasana-b.webp\nMain | Katichakrasana (Spinal Twist) - 1.5 min | images/standing/katichakrasana-a.webp, images/standing/katichakrasana-b.webp\nMain | Vrikshasana (Tree Pose) - 2 min | images/standing/vrikshasana-a.webp, images/standing/vrikshasana-b.webp\nPreparatory | Wall-supported half forward bend | images/standing/wall-half-bend.webp\nPreparatory | Half forward bend, hands on legs | images/standing/half-forward-bend.webp\nPreparatory | Single-arm standing side bend | images/standing/single-arm-side-bend-a.webp, images/standing/single-arm-side-bend-b.webp\nPreparatory | Overhead standing side bend | images/standing/overhead-side-bend-a.webp, images/standing/overhead-side-bend-b.webp\nPreparatory | Virabhadrasana II (Warrior II) | images/standing/warrior-ii-a.webp, images/standing/warrior-ii-b.webp\nPreparatory | Block-assisted standing backward bend | images/standing/block-backbend.webp",
+      "pdfLink": "class-materials/day-2.pdf"
     },
     {
       "title": "Day 3: Sitting Asanas",
@@ -248,8 +248,8 @@ window.OWF_CONTENT = {
       "description": "Prepare for three main sitting asanas with eight preparatory movements, illustrated practice photographs and supported variations.",
       "sequence": "4 min | Chanting and opening breath | 2 min: Guru and Patanjali invocations. 2 min: comfortable Full Yogic Breath; no forced breathing.\n10 min | Sukshma Vyayama | 5 min upper body: shoulder, wrist, neck mobility and side sways. 5 min lower body: gentle punches, hip, knee and ankle mobility; step in place rather than jump if preferred.\n24 min | Preparatory poses and teaching | Staff pose, butterfly and butterfly fold, hip cradle, single-leg forward bends, wide-legged reach, reverse tabletop and gentle twist preparation. Allow demonstrations, both sides and rests.\n1 min | Paschimottanasana (Seated Forward Bend) | Use a blanket, bent knees or strap as appropriate.\n1 min | Purvottanasana (Inclined Plane) | Choose a supported or bent-knee reverse tabletop variation as needed.\n2 min | Ardha Matsyendrasana (Half Spinal Twist) | Both sides; keep rotation gentle.\n7 min | Cooling breath and Yoga Nidra | 2 min: gentle Nadi Shodhana or Bhramari. 5 min: short guided Yoga Nidra.\n11 min | Meditation and knowledge | 10 min: guided Panch Kosha meditation or quiet meditation. 1 min: closing knowledge point.",
       "teacherNote": "Main sitting asanas total 4 minutes as in the reference. The preparatory block is flexible. Keep folds and twists gentle; use a chair or folded blanket as appropriate.",
-      "pdfLink": "class-materials/day-3.pdf",
-      "photos": "Preparatory sitting poses | Dandasana (Staff Pose) | images/sitting/dandasana.webp\nPreparatory sitting poses | Baddha Konasana (Butterfly Pose) | images/sitting/baddha-konasana.webp\nPreparatory sitting poses | Butterfly forward fold | images/sitting/butterfly-forward-fold.webp\nPreparatory sitting poses | Seated hip cradle (both sides) | images/sitting/hip-cradle-a.webp, images/sitting/hip-cradle-b.webp\nPreparatory sitting poses | Janu Sirsasana (Single-leg Forward Bend) | images/sitting/janu-sirsasana-a.webp, images/sitting/janu-sirsasana-b.webp\nPreparatory sitting poses | Wide-legged seated reach | images/sitting/wide-leg-reach.webp\nPreparatory sitting poses | Reverse tabletop (Bent-knee Inclined Plane) | images/sitting/reverse-tabletop.webp\nPreparatory sitting poses | Seated spinal twist preparation (both sides) | images/sitting/twist-prep-a.webp, images/sitting/twist-prep-b.webp\nMain sitting asanas | Paschimottanasana (Seated Forward Bend) - 1 min | images/sitting/paschimottanasana.webp\nMain sitting asanas | Purvottanasana (Inclined Plane) - 1 min | images/sitting/purvottanasana.webp\nMain sitting asanas | Ardha Matsyendrasana (Half Spinal Twist) - 2 min | images/sitting/ardha-matsyendrasana-a.webp, images/sitting/ardha-matsyendrasana-b.webp"
+      "photos": "Preparatory sitting poses | Dandasana (Staff Pose) | images/sitting/dandasana.webp\nPreparatory sitting poses | Baddha Konasana (Butterfly Pose) | images/sitting/baddha-konasana.webp\nPreparatory sitting poses | Butterfly forward fold | images/sitting/butterfly-forward-fold.webp\nPreparatory sitting poses | Seated hip cradle (both sides) | images/sitting/hip-cradle-a.webp, images/sitting/hip-cradle-b.webp\nPreparatory sitting poses | Janu Sirsasana (Single-leg Forward Bend) | images/sitting/janu-sirsasana-a.webp, images/sitting/janu-sirsasana-b.webp\nPreparatory sitting poses | Wide-legged seated reach | images/sitting/wide-leg-reach.webp\nPreparatory sitting poses | Reverse tabletop (Bent-knee Inclined Plane) | images/sitting/reverse-tabletop.webp\nPreparatory sitting poses | Seated spinal twist preparation (both sides) | images/sitting/twist-prep-a.webp, images/sitting/twist-prep-b.webp\nMain sitting asanas | Paschimottanasana (Seated Forward Bend) - 1 min | images/sitting/paschimottanasana.webp\nMain sitting asanas | Purvottanasana (Inclined Plane) - 1 min | images/sitting/purvottanasana.webp\nMain sitting asanas | Ardha Matsyendrasana (Half Spinal Twist) - 2 min | images/sitting/ardha-matsyendrasana-a.webp, images/sitting/ardha-matsyendrasana-b.webp",
+      "pdfLink": "class-materials/day-3.pdf"
     },
     {
       "title": "Day 4: Supine Asanas",
@@ -257,8 +257,8 @@ window.OWF_CONTENT = {
       "description": "Review the reference's four supine asanas with comfortable alternatives and guided preparation.",
       "sequence": "4 min | Chanting and opening breath | 2 min: Guru and Patanjali invocations. 2 min: comfortable Full Yogic Breath; no forced breathing.\n10 min | Sukshma Vyayama | 5 min upper body: shoulder, wrist, neck mobility and side sways. 5 min lower body: gentle punches, hip, knee and ankle mobility; step in place rather than jump if preferred.\n24 min | Preparatory poses and teaching | Constructive rest, pelvic tilts, gentle knee-to-chest, reclined hip mobility, supported Bridge and relaxation. Demonstrate accessible variations and transitions.\n1 min | Rajvishramasana (Royal Relaxation) | Comfortable reclined rest.\n1 min | Pawanmuktasana (Wind Release) | Gentle knee-to-chest variation.\n1 min | Sarvangasana (Shoulder Stand) | Advanced optional demonstration with qualified supervision; offer supported legs-up-the-wall or rest instead.\n1 min | Natrajasana-I (Dancing Shiva) | Use a gentle reclined twist variation as appropriate.\n7 min | Cooling breath and Yoga Nidra | 2 min: gentle Nadi Shodhana or Bhramari. 5 min: short guided Yoga Nidra.\n11 min | Meditation and knowledge | 10 min: guided Panch Kosha meditation or quiet meditation. 1 min: closing knowledge point.",
       "teacherNote": "Main supine asanas total 4 minutes. Shoulder Stand is advanced and optional, not required; do not attempt it unsupervised. The reference uses Natrajasana-I in the supine group.",
-      "pdfLink": "class-materials/day-4.pdf",
-      "photos": ""
+      "photos": "",
+      "pdfLink": "class-materials/day-4.pdf"
     },
     {
       "title": "Day 5: Prone Asanas",
@@ -266,8 +266,8 @@ window.OWF_CONTENT = {
       "description": "Review the prone sequence and transition to Downward Dog, as grouped in your reference.",
       "sequence": "4 min | Chanting and opening breath | 2 min: Guru and Patanjali invocations. 2 min: comfortable Full Yogic Breath; no forced breathing.\n10 min | Sukshma Vyayama | 5 min upper body: shoulder, wrist, neck mobility and side sways. 5 min lower body: gentle punches, hip, knee and ankle mobility; step in place rather than jump if preferred.\n23 min | Preparatory poses and teaching | Makarasana, supported Sphinx, gentle shoulder and hip mobility, low back extensions and rests. Move into tabletop or upright rest as needed.\n1 min | Shalabhasana (Locust Pose) | Low or alternating single-leg variation.\n1 min | Bhujangasana (Cobra Pose) | Gentle low Cobra.\n1 min | Dhanurasana (Bow Pose) | Optional gentle variation under guidance; use Sphinx or rest instead if unsuitable.\n2 min | Adhomukhswanasana (Downward Dog) | Use tabletop or wall-supported alternative as needed.\n7 min | Cooling breath and Yoga Nidra | 2 min: gentle Nadi Shodhana or Bhramari. 5 min: short guided Yoga Nidra.\n11 min | Meditation and knowledge | 10 min: guided Panch Kosha meditation or quiet meditation. 1 min: closing knowledge point.",
       "teacherNote": "The main prone-group sequence totals 5 minutes. Downward Dog is a transition rather than a prone posture. Keep back extensions comfortable and avoid forcing the neck or lower back.",
-      "pdfLink": "class-materials/day-5.pdf",
-      "photos": ""
+      "photos": "",
+      "pdfLink": "class-materials/day-5.pdf"
     },
     {
       "title": "Day 6: Integrated Yoga Flow",
@@ -275,8 +275,8 @@ window.OWF_CONTENT = {
       "description": "Bring the four asana groups and Surya Namaskar together in a single class, following the reference's integrated order.",
       "sequence": "4 min | Chanting and opening breath | 2 min: Guru and Patanjali invocations. 2 min: comfortable Full Yogic Breath; no forced breathing.\n10 min | Sukshma Vyayama | 5 min upper body: shoulder, wrist, neck mobility and side sways. 5 min lower body: gentle punches, hip, knee and ankle mobility; step in place rather than jump if preferred.\n5 min | Surya Namaskar | Slow supported rounds from Day 1; rest when needed.\n7 min | Standing asanas | Hastapadasana (1), Ardhachakrasana (1), Trikonasana (1.5), Katichakrasana (1.5), Vrikshasana (2 min).\n4 min | Sitting asanas | Paschimottanasana (1), Purvottanasana (1), Ardha Matsyendrasana (2 min).\n5 min | Prone asanas | Shalabhasana (1), Bhujangasana (1), Dhanurasana (1), Adhomukhswanasana (2 min).\n4 min | Supine asanas | Rajvishramasana (1), Pawanmuktasana (1), optional supervised Sarvangasana or supported alternative (1), Natrajasana-I (1 min).\n3 min | Transitions and rest | Distribute extra time across the practice; adapt or omit any pose.\n7 min | Cooling breath and Yoga Nidra | 2 min: gentle Nadi Shodhana or Bhramari. 5 min: short guided Yoga Nidra.\n11 min | Meditation and knowledge | 10 min: guided Panch Kosha meditation or quiet meditation. 1 min: closing knowledge point.",
       "teacherNote": "Main asana groups use the reference's 20-minute allocation. The remaining class timing is adapted to 60 minutes; choose accessible variations and no compulsory holds.",
-      "pdfLink": "class-materials/day-6.pdf",
-      "photos": ""
+      "photos": "",
+      "pdfLink": "class-materials/day-6.pdf"
     }
   ]
 };
